@@ -1,0 +1,28 @@
+{
+  "name": "central-bankr-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CENTRAL Bankr skills: four budget-aware skills that pay for Blockchain IQ data via x402 (USDC on Base) behind a pre-sign firewall, counterparty guard and hash-chained spend ledger",
+  "license": "MIT",
+  "scripts": {
+    "brief": "tsx scripts/morning-brief.ts",
+    "dry-run": "BIQ_DRY_RUN=1 tsx scripts/morning-brief.ts",
+    "event-risk": "tsx scripts/event-risk-gate.ts",
+    "stablecoins": "tsx scripts/stablecoin-watch.ts",
+    "desk": "tsx scripts/budget-desk.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@x402/evm": "^2.34.0",
+    "@x402/fetch": "^2.34.0",
+    "viem": "^2.58.13"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  },
+  "engines": { "node": ">=20" }
+}
